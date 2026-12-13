@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خطوبة أحمد ونور</title>
+<meta name="description" content="دعوة خطوبة أحمد ونور، الجمعة 18 ديسمبر 2026 الساعة 6 مساءً، قاعة ليالي للأفراح.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9.5l5 5M22 9.5l-5 5"/></symbol>
+</svg>
+
+<div dir="rtl" lang="ar" id="app">
+
+  <!-- غلاف الدعوة: الضغط على الزرار بيفتح الدعوة ويشغّل الموسيقى -->
+  <div class="cover" id="cover" role="dialog" aria-label="دعوة خطوبة أحمد ونور">
+    <div class="cover-inner">
+      <p class="eyebrow">Engagement</p>
+      <p class="names" aria-hidden="true"><span>أحمد</span><svg class="i fill"><use href="#heart"/></svg><span>نور</span></p>
+      <p class="cover-date">18 . 12 . 2026</p>
+      <button class="btn big" id="open" type="button">افتح الدعوة</button>
+      <p class="cover-note">هنستناكم تنورونا عشان فرحتنا تكمل</p>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <header class="hero">
+      <div class="hero-text">
+        <p class="eyebrow rise">You are invited<br>to the engagement of</p>
+        <p class="lead rise">أنتم مدعوون لحضور حفل خطوبة</p>
+        <h1 class="names rise" aria-label="أحمد ونور"><span>أحمد</span><svg class="i fill" aria-hidden="true"><use href="#heart"/></svg><span>نور</span></h1>
+        <p class="tagline rise">أحمد هيعيش مع نور عينه <svg class="i fill" aria-hidden="true"><use href="#heart"/></svg></p>
+      </div>
+      <div class="arch-wrap">
+        <figure class="arch">
+          <img src="assets/couple.jpg" width="900" height="876" decoding="async" alt="أحمد راكع على ركبته يقدّم الخاتم لنور وهي تغطي وشها بإيديها من الفرحة">
+        </figure>
+      </div>
+    </header>
+
+    <section class="count" aria-label="العد التنازلي لموعد الحفل">
+      <p class="count-label" id="cd-label">باقي على الفرحة</p>
+      <div class="cells" id="cd-cells">
+        <div class="cell"><b id="cd-d">0</b><span>يوم</span></div>
+        <div class="cell"><b id="cd-h">00</b><span>ساعة</span></div>
+        <div class="cell"><b id="cd-m">00</b><span>دقيقة</span></div>
+        <div class="cell"><b id="cd-s">00</b><span>ثانية</span></div>
+      </div>
+    </section>
+
+    <section class="details" aria-label="تفاصيل الحفل">
+      <div class="row">
+        <span class="ico"><svg class="i"><use href="#cal"/></svg></span>
+        <div>
+          <span class="k">التاريخ</span>
+          <span class="v">الجمعة، 18 ديسمبر 2026</span>
+        </div>
+      </div>
+      <div class="sep" aria-hidden="true"><svg class="i fill"><use href="#heart"/></svg></div>
+      <div class="row">
+        <span class="ico"><svg class="i"><use href="#clock"/></svg></span>
+        <div>
+          <span class="k">الميعاد</span>
+          <span class="v">الساعة 6:00 مساءً</span>
+        </div>
+      </div>
+      <div class="sep" aria-hidden="true"><svg class="i fill"><use href="#heart"/></svg></div>
+      <div class="row">
+        <span class="ico"><svg class="i"><use href="#pin"/></svg></span>
+        <div>
+          <span class="k">المكان</span>
+          <div class="place">
+            <span class="v">قاعة ليالي للأفراح</span>
+            <!-- غيّر لينك اللوكيشن هنا: ضع لينك القاعة من خرائط جوجل مكان href -->
+            <a class="btn" id="maps" href="https://www.google.com/maps/search/?api=1&amp;query=%D9%82%D8%A7%D8%B9%D8%A9%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D9%84%D9%84%D8%A3%D9%81%D8%B1%D8%A7%D8%AD" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>افتح اللوكيشن</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p class="script">Better Together</p>
+      <p>نتشرف بحضوركم ومشاركتنا الفرحة</p>
+      <a class="link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%D8%AD%D9%81%D9%84+%D8%AE%D8%B7%D9%88%D8%A8%D8%A9+%D8%A3%D8%AD%D9%85%D8%AF+%D9%88%D9%86%D9%88%D8%B1&amp;dates=20261218T160000Z/20261218T190000Z&amp;location=%D9%82%D8%A7%D8%B9%D8%A9+%D9%84%D9%8A%D8%A7%D9%84%D9%8A+%D9%84%D9%84%D8%A3%D9%81%D8%B1%D8%A7%D8%AD" target="_blank" rel="noopener">ضيف الميعاد على تقويم جوجل</a>
+    </footer>
+  </main>
+
+  <button class="music" id="music" type="button" aria-pressed="false" aria-label="تشغيل الموسيقى">
+    <svg class="i on"><use href="#sound"/></svg>
+    <svg class="i off"><use href="#mute"/></svg>
+  </button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
